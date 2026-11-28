@@ -10,9 +10,9 @@ Paste a YouTube, Twitch or Kick link, go live, or upload a video file. Rohme Cli
 
 Get the latest Windows release here:
 
-https://drive.google.com/file/d/14WEqzWDJ_T2jhkKjfvwo-s3aM5LY7ysq/view?usp=drivesdk
+https://drive.google.com/file/d/1KpcBVQA80PyehtowUiq6l2N7ydqkqnTF/view?usp=drivesdk
 
-Current version: **v2.0.25**
+Current version: **v2.0.27**
 
 ## Install
 
